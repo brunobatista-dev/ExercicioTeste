@@ -18,22 +18,17 @@ int num3 = teclado.nextInt();
 
 teclado.close();
 
-if ((num1 > num2) && (num1 > num3)) 
-    {System.out.printf(num1 + " é o maior. ");
-    }
-else if ((num1 == num2) || (num1 == num3) || (num2 == num3))
-    {System.out.println("Ecxitem números iguais.");
-        
-    }
-
-else if ((num2 > num1) && (num2 > num3)) 
-    {System.out.printf(num2 + " é o maior.");
-        
-    }
-    
-else {System.out.printf(num3 + " é o maior.");
-
-    }
-
+if (num1 == num2 && num2 == num3) {
+    System.out.println("Todos os números são iguais.");
+} 
+else if ((num1 >= num2) && (num1 >= num3)) {
+    System.out.println(num1 + " é o maior.");
+} 
+else if ((num2 >= num1) && (num2 >= num3)) {
+    System.out.println(num2 + " é o maior.");
+} 
+else {
+    System.out.println(num3 + " é o maior.");
+}
     }
 }
